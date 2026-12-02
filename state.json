@@ -8919,19 +8919,6 @@
       "privacy": "public",
       "thumbnail": "https://i.ytimg.com/vi/A6GosR57xEE/hqdefault.jpg"
     },
-    "UCvYPobTo42NM36X7VC4dLhA|PLhS7X27229a8wGnGARtLQikbGxcLTjRoY|XPE9t-j4xe8": {
-      "channel_id": "UCvYPobTo42NM36X7VC4dLhA",
-      "channel": "FlameFrags",
-      "handle": "@flamefragsmc",
-      "channel_url": "https://www.youtube.com/@flamefragsmc",
-      "playlist_id": "PLhS7X27229a8wGnGARtLQikbGxcLTjRoY",
-      "playlist": "FlameFrags Official Soundtracks",
-      "is_uploads": false,
-      "title": "Last Chance - Music for FlameFrags",
-      "video_id": "XPE9t-j4xe8",
-      "privacy": "public",
-      "thumbnail": "https://i.ytimg.com/vi/XPE9t-j4xe8/hqdefault.jpg"
-    },
     "UCvYPobTo42NM36X7VC4dLhA|PLhS7X27229a8wGnGARtLQikbGxcLTjRoY|WZevUTN9Lgk": {
       "channel_id": "UCvYPobTo42NM36X7VC4dLhA",
       "channel": "FlameFrags",
@@ -8957,6 +8944,19 @@
       "video_id": "EAXCjMQKOF0",
       "privacy": "public",
       "thumbnail": "https://i.ytimg.com/vi/EAXCjMQKOF0/hqdefault.jpg"
+    },
+    "UCvYPobTo42NM36X7VC4dLhA|PLhS7X27229a8wGnGARtLQikbGxcLTjRoY|XPE9t-j4xe8": {
+      "channel_id": "UCvYPobTo42NM36X7VC4dLhA",
+      "channel": "FlameFrags",
+      "handle": "@flamefragsmc",
+      "channel_url": "https://www.youtube.com/@flamefragsmc",
+      "playlist_id": "PLhS7X27229a8wGnGARtLQikbGxcLTjRoY",
+      "playlist": "FlameFrags Official Soundtracks",
+      "is_uploads": false,
+      "title": "Last Chance - Music for FlameFrags",
+      "video_id": "XPE9t-j4xe8",
+      "privacy": "public",
+      "thumbnail": "https://i.ytimg.com/vi/XPE9t-j4xe8/hqdefault.jpg"
     },
     "UCvYPobTo42NM36X7VC4dLhA|PLhS7X27229a8wGnGARtLQikbGxcLTjRoY|hhlKUVoDj4o": {
       "channel_id": "UCvYPobTo42NM36X7VC4dLhA",
@@ -14468,7 +14468,7 @@
     "entries": 942,
     "videos_checked": 513,
     "unlisted_found": 35,
-    "checked_at": "2026-12-01T23:51:27.735245+00:00"
+    "checked_at": "2026-12-02T20:57:16.352996+00:00"
   },
   "pending_backlog_cleared_v1": true
 }
