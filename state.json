@@ -9153,6 +9153,19 @@
       "privacy": "public",
       "thumbnail": "https://i.ytimg.com/vi/eMJfNFWP32M/hqdefault.jpg"
     },
+    "UCvYPobTo42NM36X7VC4dLhA|PLhS7X27229a8wGnGARtLQikbGxcLTjRoY|TGGTlR91g90": {
+      "channel_id": "UCvYPobTo42NM36X7VC4dLhA",
+      "channel": "FlameFrags",
+      "handle": "@flamefragsmc",
+      "channel_url": "https://www.youtube.com/@flamefragsmc",
+      "playlist_id": "PLhS7X27229a8wGnGARtLQikbGxcLTjRoY",
+      "playlist": "FlameFrags Official Soundtracks",
+      "is_uploads": false,
+      "title": "Scorched Earth Symphony EXTENDED - Music for FlameFrags",
+      "video_id": "TGGTlR91g90",
+      "privacy": "public",
+      "thumbnail": "https://i.ytimg.com/vi/TGGTlR91g90/hqdefault.jpg"
+    },
     "UCPLMPHT-d8GZOqL_AHJFdQQ|UUPLMPHT-d8GZOqL_AHJFdQQ|-YEo4K3UcRk": {
       "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
       "channel": "Parrot",
@@ -14345,10 +14358,10 @@
   "last_scan_report": {
     "status": "SUCCESS",
     "channels": 4,
-    "entries": 927,
-    "videos_checked": 494,
+    "entries": 928,
+    "videos_checked": 495,
     "unlisted_found": 35,
-    "checked_at": "2026-12-10T22:13:50.399393+00:00"
+    "checked_at": "2026-12-11T11:37:40.919746+00:00"
   },
   "pending_backlog_cleared_v1": true
 }
