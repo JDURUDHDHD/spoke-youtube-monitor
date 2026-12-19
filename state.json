@@ -9218,6 +9218,19 @@
       "privacy": "public",
       "thumbnail": "https://i.ytimg.com/vi/TGGTlR91g90/hqdefault.jpg"
     },
+    "UCPLMPHT-d8GZOqL_AHJFdQQ|UUPLMPHT-d8GZOqL_AHJFdQQ|y8ZDtmZK56M": {
+      "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
+      "channel": "Parrot",
+      "handle": "@Parrotx2",
+      "channel_url": "https://www.youtube.com/@Parrotx2",
+      "playlist_id": "UUPLMPHT-d8GZOqL_AHJFdQQ",
+      "playlist": "Uploads",
+      "is_uploads": true,
+      "title": "100,000 Player Minecraft War: Nether VS Overworld",
+      "video_id": "y8ZDtmZK56M",
+      "privacy": "public",
+      "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/hqdefault.jpg"
+    },
     "UCPLMPHT-d8GZOqL_AHJFdQQ|UUPLMPHT-d8GZOqL_AHJFdQQ|-YEo4K3UcRk": {
       "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
       "channel": "Parrot",
@@ -10700,6 +10713,19 @@
       "privacy": "public",
       "thumbnail": "https://i.ytimg.com/vi/-YEo4K3UcRk/hqdefault.jpg"
     },
+    "UCPLMPHT-d8GZOqL_AHJFdQQ|PLahuEUfANUkI|y8ZDtmZK56M": {
+      "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
+      "channel": "Parrot",
+      "handle": "@Parrotx2",
+      "channel_url": "https://www.youtube.com/@Parrotx2",
+      "playlist_id": "PLahuEUfANUkI",
+      "playlist": "Unstable SMP: Dimensional War Arc",
+      "is_uploads": false,
+      "title": "100,000 Player Minecraft War: Nether VS Overworld",
+      "video_id": "y8ZDtmZK56M",
+      "privacy": "public",
+      "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/hqdefault.jpg"
+    },
     "UCPLMPHT-d8GZOqL_AHJFdQQ|PLRkF39_6HfEo|1EgS0othQe4": {
       "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
       "channel": "Parrot",
@@ -11610,6 +11636,19 @@
       "privacy": "public",
       "thumbnail": "https://i.ytimg.com/vi/-YEo4K3UcRk/hqdefault.jpg"
     },
+    "UCPLMPHT-d8GZOqL_AHJFdQQ|PLbNz4_7Ztd1U|y8ZDtmZK56M": {
+      "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
+      "channel": "Parrot",
+      "handle": "@Parrotx2",
+      "channel_url": "https://www.youtube.com/@Parrotx2",
+      "playlist_id": "PLbNz4_7Ztd1U",
+      "playlist": "The Unstable SMP",
+      "is_uploads": false,
+      "title": "100,000 Player Minecraft War: Nether VS Overworld",
+      "video_id": "y8ZDtmZK56M",
+      "privacy": "public",
+      "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/hqdefault.jpg"
+    },
     "UCPLMPHT-d8GZOqL_AHJFdQQ|PLu0onnEWPanu3QkFcTyONG2uvj4RJHXaY|J0Jj6A72OoE": {
       "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
       "channel": "Parrot",
@@ -12116,6 +12155,19 @@
       "video_id": "-YEo4K3UcRk",
       "privacy": "public",
       "thumbnail": "https://i.ytimg.com/vi/-YEo4K3UcRk/hqdefault.jpg"
+    },
+    "UCPLMPHT-d8GZOqL_AHJFdQQ|PLu0onnEWPanu3QkFcTyONG2uvj4RJHXaY|y8ZDtmZK56M": {
+      "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
+      "channel": "Parrot",
+      "handle": "@Parrotx2",
+      "channel_url": "https://www.youtube.com/@Parrotx2",
+      "playlist_id": "PLu0onnEWPanu3QkFcTyONG2uvj4RJHXaY",
+      "playlist": "Unstable SMP: All Videos (IN ORDER)",
+      "is_uploads": false,
+      "title": "100,000 Player Minecraft War: Nether VS Overworld",
+      "video_id": "y8ZDtmZK56M",
+      "privacy": "public",
+      "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/hqdefault.jpg"
     }
   },
   "playlists": {
@@ -12717,6 +12769,33 @@
           {
             "name": "Creator",
             "value": "Spoke",
+            "inline": true
+          },
+          {
+            "name": "Visibility",
+            "value": "public",
+            "inline": true
+          }
+        ]
+      },
+      "type": "alert",
+      "digest_cursor_after": null,
+      "digest_date": null
+    },
+    "video:y8ZDtmZK56M": {
+      "payload": {
+        "title": "🆕 NEW VIDEO",
+        "description": "**100,000 Player Minecraft War: Nether VS Overworld**\n[Watch on YouTube](https://www.youtube.com/watch?v=y8ZDtmZK56M)\n[Visit channel](https://www.youtube.com/@Parrotx2)",
+        "color": 3066993,
+        "timestamp": "2026-12-19T00:21:09.846913+00:00",
+        "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M",
+        "thumbnail": {
+          "url": "https://i.ytimg.com/vi/y8ZDtmZK56M/hqdefault.jpg"
+        },
+        "fields": [
+          {
+            "name": "Creator",
+            "value": "Parrot",
             "inline": true
           },
           {
@@ -14399,6 +14478,12 @@
       "title": "🆕 NEW VIDEO",
       "description": "10,000 Minecraft Player War: END vs NETHER",
       "url": "https://www.youtube.com/watch?v=FZcTjE_PdBU"
+    },
+    {
+      "id": "video:y8ZDtmZK56M",
+      "title": "🆕 NEW VIDEO",
+      "description": "100,000 Player Minecraft War: Nether VS Overworld",
+      "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M"
     }
   ],
   "digest_cursor": 266,
@@ -14443,10 +14528,10 @@
   "last_scan_report": {
     "status": "SUCCESS",
     "channels": 4,
-    "entries": 932,
-    "videos_checked": 496,
+    "entries": 936,
+    "videos_checked": 497,
     "unlisted_found": 35,
-    "checked_at": "2026-12-18T20:59:47.884361+00:00"
+    "checked_at": "2026-12-19T00:21:09.847232+00:00"
   },
   "pending_backlog_cleared_v1": true
 }
