@@ -9218,6 +9218,19 @@
       "privacy": "public",
       "thumbnail": "https://i.ytimg.com/vi/TGGTlR91g90/hqdefault.jpg"
     },
+    "UCvYPobTo42NM36X7VC4dLhA|PLhS7X27229a8wGnGARtLQikbGxcLTjRoY|L6JzRm3x5S0": {
+      "channel_id": "UCvYPobTo42NM36X7VC4dLhA",
+      "channel": "FlameFrags",
+      "handle": "@flamefragsmc",
+      "channel_url": "https://www.youtube.com/@flamefragsmc",
+      "playlist_id": "PLhS7X27229a8wGnGARtLQikbGxcLTjRoY",
+      "playlist": "FlameFrags Official Soundtracks",
+      "is_uploads": false,
+      "title": "Oblivionfire EXTENDED - Music for FlameFrags",
+      "video_id": "L6JzRm3x5S0",
+      "privacy": "public",
+      "thumbnail": "https://i.ytimg.com/vi/L6JzRm3x5S0/hqdefault.jpg"
+    },
     "UCPLMPHT-d8GZOqL_AHJFdQQ|UUPLMPHT-d8GZOqL_AHJFdQQ|y8ZDtmZK56M": {
       "channel_id": "UCPLMPHT-d8GZOqL_AHJFdQQ",
       "channel": "Parrot",
@@ -14528,10 +14541,10 @@
   "last_scan_report": {
     "status": "SUCCESS",
     "channels": 4,
-    "entries": 936,
-    "videos_checked": 497,
+    "entries": 937,
+    "videos_checked": 498,
     "unlisted_found": 35,
-    "checked_at": "2026-12-27T01:59:54.258284+00:00"
+    "checked_at": "2026-12-27T08:41:07.619002+00:00"
   },
   "pending_backlog_cleared_v1": true
 }
